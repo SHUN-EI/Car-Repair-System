@@ -42,6 +42,10 @@ uploads/
 *.sqlite3
 *.sqlite
 
+# ===== 训练产物（脚本在 training/，数据和权重不入库）=====
+training/data/
+training/saves/
+
 # ===== 本地模型（体积大，不入库）=====
 # 只忽略本地权重目录。不要写成 models/，否则 backend/app/models 里的新 ORM 文件也会被忽略。
 backend/models/
